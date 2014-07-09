@@ -10,4 +10,10 @@ Development focus for OpenAleaLab 1.0:
 - Define project management strategy and a complete workflow (git, workflow, documentation edition and publication, simplified installation, website management, etc.).
 
 ### Project
-- (H,1) Edit and create a project ([Issues](https://github.com/openalea/openalea/issues?labels=project&page=1&state=open)) 
+- (H,1) Edit and create a project ([Issues](https://github.com/openalea/openalea/issues?labels=project&state=open)) 
+
+### Configuration
+- (H,1) Extensible configuration editable by users ([config issues](https://github.com/openalea/openalea/issues?labels=config&state=open)) 
+
+### Models
+- (H,1) Abstract models ([config issues](https://github.com/openalea/openalea/issues?labels=model&state=open)) 
