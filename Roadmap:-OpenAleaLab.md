@@ -16,4 +16,4 @@ Development focus for OpenAleaLab 1.0:
 - (H,1) Extensible configuration editable by users ([config issues](https://github.com/openalea/openalea/issues?labels=config&state=open)) 
 
 ### Models
-- (H,1) Abstract models ([config issues](https://github.com/openalea/openalea/issues?labels=model&state=open)) 
+- (H,1) Abstract models ([model issues](https://github.com/openalea/openalea/issues?labels=model&state=open)) 
