@@ -9,3 +9,5 @@ Development focus for OpenAleaLab 1.0:
 - Work on software architecture to have simple yet extensible and modular system.
 - Define project management strategy and a complete workflow (git, workflow, documentation edition and publication, simplified installation, website management, etc.).
 
+### Project
+- (H,1) Edit and create a project (IS #3) 
