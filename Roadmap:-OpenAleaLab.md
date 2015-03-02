@@ -17,3 +17,6 @@ Development focus for OpenAleaLab 1.0:
 
 ### Models
 - (H,1) Abstract models ([model issues](https://github.com/openalea/openalea/issues?labels=model&state=open)) 
+
+### Installation
+- (H,1) Debian packages & pip installer ([install issues](https://github.com/openalea/openalea/issues?labels=installation&state=open)) 
