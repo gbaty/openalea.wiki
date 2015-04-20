@@ -6,5 +6,6 @@ This wiki contains:
 
 * OpenAlea roadmaps and development plans:
   - [Roadmap for OpenAleaLab](wiki/Roadmap:-OpenAleaLab)
+  - [Todo list](wiki/todo)
 
 * [OpenAleaLab services](wiki/services)
